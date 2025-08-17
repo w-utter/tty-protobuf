@@ -1,0 +1,19 @@
+[package]
+name = "tty-protobuf"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.47", features = ["fs", "macros", "rt", "rt-multi-thread"]}
+
+eframe = "0.32"
+rfd = "0.15"
+
+protobuf = "3.7.2"
+protobuf-parse = "3.7.2"
+anyhow = "1.0"
+
+serialport = "4.7"
+
+[features]
+reflect = []
